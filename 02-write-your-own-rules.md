@@ -1,6 +1,6 @@
 # 02 — Write Your Own Rules
 
-**CyberKnight — Suricata Network Defence Labs**
+**ELARVION — Suricata Network Defence Labs**
 
 ## Objective
 
