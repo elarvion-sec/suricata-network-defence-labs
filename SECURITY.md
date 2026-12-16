@@ -1,6 +1,6 @@
 # Security policy
 
-This is a CyberKnight learning and defensive-security project. It is provided for
+This is an ELARVION learning and defensive-security project. It is provided for
 education and for use in your own lab, or on systems you own or have explicit
 written permission to test. Do not use it against systems you do not own or
 are not authorised to assess.
