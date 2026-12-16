@@ -1,10 +1,10 @@
 <div align="center">
 
-# ⚔️ Suricata Network Defence Labs
+# Suricata Network Defence Labs
 
 ### Five hands-on labs. One isolated network. Evidence over claims.
 
-**CyberKnight — Security Labs & Defensive Tools**
+**ELARVION — Exploring technology. Understanding systems. Building with purpose.**
 
 `SURICATA` · `KALI LINUX` · `NMAP` · `IPTABLES` · `RSYSLOG` · `LAB-ONLY`
 
