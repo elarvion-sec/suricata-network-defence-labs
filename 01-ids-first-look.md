@@ -1,6 +1,6 @@
 # 01 — IDS First Look
 
-**CyberKnight — Suricata Network Defence Labs**
+**ELARVION — Suricata Network Defence Labs**
 
 ## Objective
 
