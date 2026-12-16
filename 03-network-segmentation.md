@@ -1,6 +1,6 @@
 # 03 — Network Segmentation Lab
 
-**CyberKnight — Suricata Network Defence Labs**
+**ELARVION — Suricata Network Defence Labs**
 
 ## Objective
 
