@@ -1,6 +1,6 @@
 # 05 — SOC in a Box
 
-**CyberKnight — Suricata Network Defence Labs**
+**ELARVION — Suricata Network Defence Labs**
 
 ## Objective
 
