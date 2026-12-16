@@ -1,6 +1,6 @@
 # 04 — Evasion vs Detection
 
-**CyberKnight — Suricata Network Defence Labs**
+**ELARVION — Suricata Network Defence Labs**
 
 ## Objective
 
